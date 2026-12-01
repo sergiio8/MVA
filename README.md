@@ -6,10 +6,14 @@ This private repository collects selected code, Jupyter notebooks, and original 
 
 | Area | Contents |
 | --- | --- |
-| [ALTEGRAD](ALTEGRAD/) | Selected lab code and notebooks, including Lab 5 Python sources, plus the original Lab 4 and Lab 5 reports. |
-| [GDL](GDL/) | Selected practical-work notebooks and supporting Python utilities, including the TD4 notebook, organized by TD. |
+| [ALTEGRAD](ALTEGRAD/) | Labs 1–6 with selected notebooks, Python sources, supporting data, and original reports. |
+| [GDL](GDL/) | TD 1–6 with selected notebooks and supporting Python utilities. |
 | [ORCV](ORCV/) | Selected assignment notebooks, an original report, and a co-authored project report. |
 | [PyTorch](PyTorch/) | Selected PyTorch notebooks. |
+
+## Folder convention
+
+Course-area folders keep the official names **ALTEGRAD**, **GDL**, **ORCV**, and **PyTorch**. Individual deliveries use two-digit numbering, for example `Lab01`, `Lab02`, `TD01`, and `TD06`, to keep the portfolio in chronological and alphabetical order.
 
 ## Scope
 
