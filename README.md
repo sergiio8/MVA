@@ -7,13 +7,15 @@ This private repository collects selected code, Jupyter notebooks, and original 
 | Area | Contents |
 | --- | --- |
 | [ALTEGRAD](ALTEGRAD/) | Labs 1–6 with selected notebooks, Python sources, supporting data, and original reports. |
+| [GDA](GDA/) | Collaborative Flow Matching for Generative Modelling project. |
 | [GDL](GDL/) | TD 1–6 with selected notebooks and supporting Python utilities. |
 | [ORCV](ORCV/) | Selected assignment notebooks, an original report, and a co-authored project report. |
+| [PGM](PGM/) | Mixture of Experts and Mixture Density Networks project, with its poster and notebook. |
 | [PyTorch](PyTorch/) | Selected PyTorch notebooks. |
 
 ## Folder convention
 
-Course-area folders keep the official names **ALTEGRAD**, **GDL**, **ORCV**, and **PyTorch**. Individual deliveries use two-digit numbering, for example `Lab01`, `Lab02`, `TD01`, and `TD06`, to keep the portfolio in chronological and alphabetical order.
+Course-area folders keep the official names **ALTEGRAD**, **GDA**, **GDL**, **ORCV**, **PGM**, and **PyTorch**. Individual deliveries use two-digit numbering, for example `Lab01`, `Lab02`, `TD01`, and `TD06`; projects are grouped in a `Project` folder.
 
 ## Scope
 
